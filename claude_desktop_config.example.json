@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "wave": {
+      "command": "node",
+      "args": [
+        "/absolute/path/to/wave-mcp-readonly/dist/index.js"
+      ],
+      "env": {
+        "WAVE_ACCESS_TOKEN": "your-access-token",
+        "WAVE_BUSINESS_ID": "your-business-id"
+      }
+    }
+  }
+}
